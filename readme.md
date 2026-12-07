@@ -1090,6 +1090,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
   *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
 
+- **Orkas**
+  Open-source desktop workspace for creating and checking reports, spreadsheets, and PDF packages from supplied project files. Construction teams can use it to assemble reviewable handovers from site notes and delivery records.
+  *Website: [orkas.ai](https://orkas.ai/) · GitHub: [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
